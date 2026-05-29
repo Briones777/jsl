@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSL Security Group | Quezon City Security Services</title>
+  <link rel="icon" type="image/png" href="images/logo2.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Toggle mobile menu
+    function toggleMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+
+</head>
+<body class="font-sans bg-gray-50 text-black">
+
+  <!-- Header / Navbar -->
+  <header class="bg-gray-600 text-white shadow fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+            
+           <!-- Logo + Site Name + Address -->
+        <div class="flex flex-col items-start space-y-1">
+        <!-- Logo + Site Name -->
+        <div class="flex items-center space-x-3">
+            <img src="images/logo2.png" alt="JSL Security Group Logo" class="h-10 w-10 object-contain">
+            <h1 class="text-3xl font-bold">JSL Security Group</h1>
+        </div>
+        
+        <!-- Address -->
+        <div class="text-[#E4FF30] text-sm">
+            <p>Bldg. 13 3rd Ave, Quezon City, Metro Manila</p>   
+        </div>
+        </div>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex space-x-6 font-semibold text-[#E4FF30] text-md">
+            <a href="#about" class="hover:text-[#FFEB00] hover:underline">About</a>
+            <a href="#services" class="hover:text-[#FFEB00] hover:underline">Services</a>
+            <a href="#contact" class="hover:text-[#FFEB00] hover:underline">Contact</a>
+            <a href="careers.html" class="hover:text-[#FFEB00] hover:underline">Careers</a>
+            <a href="gallery.html" class="hover:text-[#FFEB00] hover:underline">Gallery</a>
+            <a href="#news" class="hover:text-[#FFEB00] hover:underline">News and Updates</a>
+            </nav>
+
+            <!-- Hamburger Button (Mobile) -->
+            <!-- Hamburger Button -->
+<button class="md:hidden" onclick="toggleMenu()">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"/>
+    </svg>
+</button>
+
+<!-- Mobile Menu (Slide-out Panel) -->
+<nav id="mobile-menu" class="fixed top-0 right-0 h-full w-0 bg-gray-800 text-[#E4FF30] font-semibold overflow-hidden transition-all duration-300 md:hidden">
+    <!-- Close Button -->
+    <div class="flex justify-end p-4">
+        <button onclick="toggleMenu()">
+            <svg class="w-6 h-6 text-[#E4FF30]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Menu Links -->
+    <div class="flex flex-col mt-4">
+        <a href="#about" class="block px-4 py-2 hover:text-[#FFEB00]">About</a>
+        <a href="#services" class="block px-4 py-2 hover:text-[#FFEB00]">Services</a>
+        <a href="#contact" class="block px-4 py-2 hover:text-[#FFEB00]">Contact</a>
+        <a href="careers.html" class="block px-4 py-2 hover:text-[#FFEB00]">Careers</a>
+        <a href="gallery.html" class="block px-4 py-2 hover:text-[#FFEB00]">Gallery</a>
+        <a href="#news" class="block px-4 py-2 hover:text-[#FFEB00]">News and Updates</a>
+    </div>
+</nav>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('mobile-menu');
+    if (menu.style.width === '30%') {
+        menu.style.width = '0';
+    } else {
+        menu.style.width = '30%';
+    }
+}
+</script>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <nav id="mobile-menu" class="hidden bg-gray-800 md:hidden text-[#E4FF30] font-semibold">
+            <a href="#about" class="block px-4 py-2 hover:text-[#FFEB00]">About</a>
+            <a href="#services" class="block px-4 py-2 hover:text-[#FFEB00]">Services</a>
+            <a href="#contact" class="block px-4 py-2 hover:text-[#FFEB00]">Contact</a>
+            <a href="careers.html" class="block px-4 py-2 hover:text-[#FFEB00]">Careers</a>
+            <a href="gallery.html" class="block px-4 py-2 hover:text-[#FFEB00]">Gallery</a>
+            <a href="#news" class="block px-4 py-2 hover:text-[#FFEB00]">News and Updates</a>
+        </nav>
+</header>
+
+  <!-- Hero Section -->
+ <section id="services" class="relative h-screen overflow-hidden">
+  <div id="slides-container" class="relative w-full h-full bg-white">
+
+    <!-- Slide 1 (VISIBLE ON LOAD) -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-100"
+      style="background-image: url('images/intra.jpg');">
+
+      <div class="absolute inset-0 bg-white/10"></div>
+
+      <div class="ribbon-container">
+        <h3 class="ribbon-text title">Guard Services</h3>
+        <p class="ribbon-text desc">
+          Duly licensed professional trained security personnel to protect your property and assets.
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+      style="background-image: url('images/officers.jpg');">
+      <div class="absolute inset-0 bg-white/10"></div>
+      <div class="ribbon-container">
+        <h3 class="ribbon-text title">Event Security</h3>
+        <p class="ribbon-text desc">
+          Ensure safety and order at corporate events, parties, and gatherings.
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+      style="background-image: url('images/officers3.jpg');">
+      <div class="absolute inset-0 bg-white/10"></div>
+      <div class="ribbon-container">
+        <h3 class="ribbon-text title">Corporate Security</h3>
+        <p class="ribbon-text desc">
+          Tailored security solutions for businesses of all sizes.
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+      style="background-image: url('images/officers4.jpg');">
+      <div class="absolute inset-0 bg-white/10"></div>
+      <div class="ribbon-container">
+        <h3 class="ribbon-text title">Patrol Services</h3>
+        <p class="ribbon-text desc">
+          Regular patrolling to prevent incidents and ensure peace of mind.
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+      style="background-image: url('images/officers6.jpg');">
+      <div class="absolute inset-0 bg-white/10"></div>
+      <div class="ribbon-container">
+        <h3 class="ribbon-text title">Specialized Security</h3>
+        <p class="ribbon-text desc">
+          Customized security solutions for high-risk operations.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Tailwind Custom Animation -->
+<style>
+  .ribbon-container {
+  position: absolute;
+  bottom: 6rem;
+  left: 1rem;
+  z-index: 8;
+  max-width: 720px;
+
+  /* Background with opacity */
+  background: rgba(75, 85, 99, 0.85); /* gray-600 with slight transparency */
+
+  padding: 1.5rem 1.2rem;
+  border-left: #E4FF30 8px solid;
+  border-radius: 0 0 1.5rem 0;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+
+  transform: translateX(-120px) translateY(20px);
+}
+
+
+  .title {
+    font-size: clamp(2.2rem, 3vw, 4.2rem);
+    font-weight: 600;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .desc {
+    font-size: clamp(1.2rem, 2.5vw, 1rem);
+    color: #E4FF30;
+    line-height: -1.4;
+  }
+
+  @keyframes ribbonIn {
+    to {
+      opacity: 1;
+      transform: translateX(0) translateY(0);
+    }
+  }
+
+  .animate-ribbon {
+    animation: ribbonIn 1s ease-out forwards;
+  }
+</style>
+
+
+<!-- JavaScript for Slide Transitions + Text Animation -->
+<script>
+  const slides = document.querySelectorAll(".slide");
+  let currentIndex = 0;
+
+  function animateRibbon(slide) {
+    const ribbon = slide.querySelector(".ribbon-container");
+    if (!ribbon) return;
+
+    ribbon.classList.remove("animate-ribbon");
+    void ribbon.offsetWidth;
+    ribbon.classList.add("animate-ribbon");
+  }
+
+  function showNextSlide() {
+    slides[currentIndex].classList.remove("opacity-100");
+    slides[currentIndex].classList.add("opacity-0");
+
+    currentIndex = (currentIndex + 1) % slides.length;
+
+    slides[currentIndex].classList.remove("opacity-0");
+    slides[currentIndex].classList.add("opacity-100");
+
+    animateRibbon(slides[currentIndex]);
+  }
+
+  // Initial animation
+  animateRibbon(slides[0]);
+
+  setInterval(showNextSlide, 5000);
+</script>
+
+
+
+  <!-- About Section -->
+ <section id="about" class="relative bg-gray-600 w-full py-20 px-4 mt-18 shadow-sm">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 grid md:grid-cols-2 items-center">
+
+    <!-- Left: About Text with Border -->
+    <div class="bg-gray-700 p-8 rounded-lg shadow-lg">
+      <h3 class="text-4xl font-bold mb-6 text-white underline decoration-[#E4FF30]">
+        About Us
+      </h3>
+
+      <p class="text-lg leading-relaxed mb-4 text-white">
+        JSL Security Group is a premier security agency providing professional and reliable security solutions for businesses, events, and residential communities in Quezon City.
+      </p>
+
+      <p class="text-lg leading-relaxed mb-4 text-[#E4FF30]">
+        Our mission is to ensure safety, peace of mind, and a secure environment for all our clients.
+      </p>
+
+      <!-- About Statement -->
+      <p class="text-lg leading-relaxed mt-6 text-gray-200 italic">
+        <strong>About Statement:</strong> At JSL Security Group, we are committed to fostering a culture of vigilance, integrity, and continuous improvement. Our team’s expertise, dedication, and proactive approach ensure that every client experiences unparalleled protection and peace of mind.
+      </p>
+    </div>
+
+    <!-- Right: CEO Photo -->
+    <div class="flex justify-center md:justify-end">
+      <img 
+        src="images/ceo.jpg" 
+        alt="CEO of JSL Security Group" 
+        class="w-full max-w-md md:max-w-lg h-auto object-cover rounded-lg shadow-xl border-2 border-[#E4FF30]"
+      >
+    </div>
+
+  </div>
+</section>
+
+  <section 
+    id="home" 
+    class="relative bg-cover bg-center h-screen flex items-center justify-center text-black shadow-sm"
+    style="background-image: url('images/guardformation.jpg');"
+  >
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-white bg-opacity-80"></div>
+
+    <div class="relative text-center px-4">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-14 mb-1">Protecting What Matters Most</h2>
+      <p class="text-base sm:text-lg md:text-lg font-semibold mb-6">Trusted Security Services in Quezon City</p>
+      <a href="tel:09399138482" class="bg-[#E4FF30] hover:bg-[#FFEB00] text-gray-900 font-semibold py-3 px-4 rounded shadow-lg">Call Now</a>
+    </div>
+  </section>
+
+  <section 
+    id="careers" 
+    class="relative bg-cover bg-center h-screen md:h-screen flex items-center justify-center text-white"
+    style="background-image: url('images/logos.jpg');"
+    >
+    <div class="text-center px-4 sm:px-6 md:px-8 mt-[35%]">
+        <h1 class="text-2xl sm:text-3xl md:text-5xl font-bold">Join Our Team</h1>
+        <p class="mt-4 text-sm sm:text-base md:text-lg">We’re looking for talented individuals.</p>
+        <a href="careers.html" class="mt-6 inline-block bg-[#E4FF30] hover:bg-[#FFEB00] text-gray-900 py-2 px-6 rounded transition mb-4 font-semibold">Apply Now</a>
+    </div>
+    </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 shadow-xl">
+  <div class="relative max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <!-- Left: Photo Collage -->
+      <div class="grid grid-cols-2 gap-4 shadow-lg">
+        <!-- Large image -->
+        <div class="col-span-2">
+          <img 
+            src="images/training.jpg" 
+            alt="Security Training Session"
+            class="w-full h-64 object-cover rounded-xl shadow-lg"
+          >
+        </div>
+
+        <!-- Small images -->
+        <img 
+          src="images/training2.jpg" 
+          alt="Seminar and Classroom Training"
+          class="w-full h-40 object-cover rounded-xl shadow-lg"
+        >
+        <img 
+          src="images/training3.jpg" 
+          alt="Field Training Exercise"
+          class="w-full h-40 object-cover rounded-xl shadow-lg"
+        >
+      </div>
+
+      <!-- Right: Text Content -->
+      <div>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-600 mb-4">
+          Training & Seminars
+        </h3>
+
+        <div class="h-1 w-20 bg-[#E4FF30] mb-6 rounded"></div>
+
+        <p class="text-lg text-gray-700 leading-relaxed mb-4">
+          At <strong>JSL Security Group</strong>, we believe that excellence in security
+          begins with continuous education and disciplined training.
+          Our personnel regularly undergo structured programs designed to
+          sharpen their skills, awareness, and professional conduct.
+        </p>
+
+        <p class="text-lg text-gray-700 leading-relaxed mb-4">
+          Through ongoing seminars, tactical drills, and classroom-based learning,
+          our guards stay up to date with the latest security protocols, emergency
+          response techniques, and industry best practices.
+        </p>
+
+        <p class="text-lg text-gray-700 leading-relaxed">
+          This commitment to continuous learning ensures that our team remains
+          prepared, confident, and capable of delivering reliable protection
+          in any environment.
+        </p>
+      </div>
+     </div>
+    </div>
+</section>
+
+  <!-- Footer -->
+<footer class="bg-gray-600 text-white py-10">
+  <div class="max-w-7xl mx-auto px-4 space-y-8">
+
+    <!-- JSL Security Group Main Info -->
+    <div class="text-center md:text-left">
+    <img src="images/logo2.png" alt="Formula 4 Logo" class="h-12 object-contain">
+      <h2 class="text-2xl font-bold mb-2">JSL Security Group</h2>
+      <p class="text-[#E4FF30] text-sm">Bldg. #13, 3rd Ave., Brgy. Bagong Lipunan ng Crame, Quezon City, 1111</p>
+    </div>
+
+    <!-- Departments & Phone Numbers -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-white">
+      <div>
+        <p><strong><span class="text-[#E4FF30]">Chairman:</span></strong>&nbsp; 0917 514 4446</p>
+        <p><strong><span class="text-[#E4FF30]">Operations:</span></strong>&nbsp; 0917 329 3458 | 0917 153 2499 | 0915 822 0639</p>
+        <p><strong><span class="text-[#E4FF30]">Admin:</span></strong>&nbsp; 0977 807 4022</p>
+        <p><strong><span class="text-[#E4FF30]">HR:</span></strong>&nbsp; 0917 803 7871 | 0917 544 7772</p>
+        <p><strong><span class="text-[#E4FF30]">Recruitment:</span></strong>&nbsp; 0956 361 8717</p>
+         <p><strong><span class="text-[#E4FF30]">Contracts:</span></strong>&nbsp; 0917 319 3300</p>
+      </div>
+      <div>
+        <p><strong><span class="text-[#E4FF30]">Payroll:</span></strong>&nbsp; 0917 527 0609 | 0939 913 8482</p>
+        <p><strong><span class="text-[#E4FF30]">Bill & Coll:</span></strong>&nbsp; (02)7 001 1563 | 0923 083 1375 | 0917 860 3077</p>
+        <p><strong><span class="text-[#E4FF30]">Finance:</span></strong>&nbsp; (02)8 733 8504 | 0917 575 9225</p>
+        <p><strong><span class="text-[#E4FF30]">Benefits:</span></strong>&nbsp; 0998 855 9897</p>
+        <p><strong><span class="text-[#E4FF30]">Logistics:</span></strong>&nbsp; 0933 866 9326</p>
+        <p><strong><span class="text-[#E4FF30]">Training:</span></strong>&nbsp;  0917 887 4448 | 0917 770 3625</p>
+      </div>
+      <div>
+        <p><strong><span class="text-[#E4FF30]">Facebook:</span></strong>&nbsp; JSL Security Group</p>
+        <p><strong><span class="text-[#E4FF30]">Email Main:</span></strong>&nbsp; jsl_sec.agency@yahoo.com</p>
+        <p><strong><span class="text-[#E4FF30]">Payroll Email:</span></strong>&nbsp; jslpayroll@yahoo.com</p>
+        <p><strong><span class="text-[#E4FF30]">Finance Email:</span></strong>&nbsp; jsl_sec.agencyfinance@yahoo.com</p>
+        <p><strong><span class="text-[#E4FF30]">Training Email:</span></strong>&nbsp; guard_skills06@yahoo.com</p>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="mt-6 border-t border-[#E4FF30] pt-4 text-center text-[#E4FF30] text-sm font-semibold">
+      &copy; 2026 JSL Security Group. All rights reserved. 
+      <p class="text-xs">Develop and design by: Brion Digital solutions</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie Banner -->
+<div id="cookie-banner" class="fixed bottom-4 left-4 right-4 md:bottom-6 md:left-1/2 md:translate-x-[-50%] bg-gray-900 text-white p-4 md:p-6 rounded-lg shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4 z-50">
+  <p class="text-sm sm:text-base">
+    We use cookies to improve your experience. By using our site, you agree to our 
+    <a href="/privacy" class="underline hover:text-gray-300">Privacy Policy</a>.
+  </p>
+  <button id="accept-cookies" class="bg-white text-gray-900 px-4 py-2 rounded hover:bg-gray-200 transition">
+    Accept
+  </button>
+</div>
+
+<script>
+  // Check if cookie consent is already given
+  if(localStorage.getItem('cookieConsent')) {
+    document.getElementById('cookie-banner').style.display = 'none';
+  }
+
+  // Accept button click
+  document.getElementById('accept-cookies').addEventListener('click', function() {
+    localStorage.setItem('cookieConsent', true);
+    document.getElementById('cookie-banner').style.display = 'none';
+  });
+</script>
+
+<!-- Inquiry Modal -->
+<div id="inquiry-modal" class="fixed inset-0 bg-black/60 flex items-center justify-center z-50 hidden">
+  <div class="bg-gray-600 bg-opacity-70 w-full max-w-lg mx-4 rounded-xl shadow-2xl relative">
+
+    <!-- Close Button -->
+    <button onclick="closeInquiry()" class="absolute top-3 right-3 text-[#E4FF30] hover:text-black text-xl">
+      &times;
+    </button>
+
+    <!-- Modal Content -->
+    <div class="p-6">
+      <h3 class="text-2xl font-bold text-[#E4FF30] mb-2">
+        Need Security Services?
+      </h3>
+      <p class="text-white font-semibold mb-6">
+        Send us a message and our team will get back to you promptly.
+      </p>
+
+      <!-- Inquiry Form -->
+      <form action="mailto:jsl_sec.agency@yahoo.com" method="post" enctype="text/plain">
+        <div class="mb-4">
+          <label class="block text-sm font-semibold text-[#E4FF30] mb-1">Full Name:</label>
+          <input type="text" name="name" required
+            class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#E4FF30]">
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-semibold text-[#E4FF30] mb-1">Email:</label>
+          <input type="email" name="email" required
+            class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#E4FF30]">
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-semibold text-[#E4FF30] mb-1">Message:</label>
+          <textarea name="message" rows="4" required
+            class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#E4FF30]"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-[#E4FF30] hover:bg-[#FFEB00] text-gray-900 font-bold py-3 rounded-lg transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+<script>
+  function showInquiry() {
+    document.getElementById('inquiry-modal').classList.remove('hidden');
+  }
+
+  function closeInquiry() {
+    document.getElementById('inquiry-modal').classList.add('hidden');
+    localStorage.setItem('inquiryShown', 'true');
+  }
+
+  // Show prompt once per visitor
+  window.addEventListener('load', () => {
+    if (!localStorage.getItem('inquiryShown')) {
+      setTimeout(showInquiry, 5000);
+    }
+  });
+</script>
+
+</body>
+</html>
